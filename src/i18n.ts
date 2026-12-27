@@ -25,7 +25,7 @@ const en = {
     caption: (l: number, g: number, v: number) =>
       `Sample numbers, not a real place: ${s1(l)} m to cross, ${s1(g)} s of green, walking at ${v} m/s.`,
     factTitle: 'Most lights assume a faster walker',
-    fact: 'A UK study timed 1,110 people over 65 who have trouble walking. Crossings there assume 1.2 metres per second. Only 17 of the 1,110 walked that fast at their usual pace. Their average was 0.77.',
+    fact: 'A UK study timed 1,110 people aged 65 and over who have trouble walking. Crossings there assume 1.2 metres per second. Only 17 of the 1,110 walked that fast at their usual pace. Their average was 0.77.',
     factSource: 'Read the study (Age and Ageing, 2025)',
     privacyTitle: 'Your measurements stay on this device',
     privacy: 'There is no account and no server. When you use the map, your browser asks OpenFreeMap for the map and OpenStreetMap for crossings and place names.',
